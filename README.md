@@ -87,6 +87,7 @@ uvicorn api:app --reload
 ```
 
 **8. Open <http://localhost:8000>.**
+**8.1. Open <https://group-13-2026.onrender.com/>.**
 
 ## API
 
